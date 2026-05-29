@@ -1,0 +1,10 @@
+feedparser
+requests
+beautifulsoup4
+jinja2
+python-dotenv
+sqlite3  # builtin, listed for clarity
+# optional: sqlalchemy (if you prefer an ORM)
+# optional: pytest (for testing)
+# optional: apscheduler (for local scheduling)
+# optional: python-instagram-graph-api (or use raw requests)
